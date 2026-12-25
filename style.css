@@ -1193,6 +1193,7 @@ body.is-theme-dark .topbar-mobile-brand{color:#f4f4f6}
    ========================================================================== */
 .praise.praise-hz{
   position:relative;
+  z-index:2;
   background:#f0f0f0 !important;
   color:#111113 !important;
   padding:0 !important;
@@ -1202,6 +1203,7 @@ body.is-theme-dark .topbar-mobile-brand{color:#f4f4f6}
 .phz-sticky{
   position:sticky;
   top:0;
+  z-index:3;
   height:100vh;
   display:flex;
   flex-direction:column;
@@ -1344,7 +1346,8 @@ body.is-theme-dark .topbar-mobile-brand{color:#f4f4f6}
 }
 .th-cta-card .btn-solid{
   background:#fff;border-color:#fff;color:#0d0d10;
-  position:relative;z-index:5;pointer-events:auto;
+  position:relative;z-index:30;pointer-events:auto;
+  transform:translateZ(6px);
 }
 .th-cta-card .btn-solid:hover{border-color:var(--orange);color:#0d0d10}
 .phz-bar-wrap{padding-inline:var(--pad)}
