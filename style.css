@@ -1878,15 +1878,14 @@ body.is-theme-dark .topbar-mobile-brand{color:#f4f4f6}
 /* Minimal airy white-theme Let's Talk popup — fits cleanly within 100vh, zero scroll */
 .modal-overlay{padding:clamp(14px,3vh,28px)}
 .modal-card.modal-card-v2{
-  width:min(1140px,95vw);
-  min-height:min(640px,86vh);
-  max-height:94vh;
+  width:min(1100px,95vw);
+  max-height:92vh;
   overflow:hidden;
   background:#f0f0f0;
   color:#0d0d10;
   border-radius:28px;
   border-top:0;
-  padding:clamp(34px,5vh,64px) clamp(32px,4.5vw,72px);
+  padding:clamp(26px,3.6vh,42px) clamp(28px,4vw,56px);
   box-shadow:0 40px 100px rgba(0,0,0,.32);
   display:flex;
   flex-direction:column;
@@ -1991,6 +1990,7 @@ body.is-theme-dark .topbar-mobile-brand{color:#f4f4f6}
   color:#0d0d10;
   transition:background .5s cubic-bezier(.22,1,.36,1),color .5s cubic-bezier(.22,1,.36,1),transform .5s cubic-bezier(.22,1,.36,1),box-shadow .5s cubic-bezier(.22,1,.36,1);
 }
+.m-checks .check i{display:none}
 .m-checks .check:hover{
   transform:translateY(-2px);
   box-shadow:0 8px 18px rgba(13,13,16,.08);
@@ -2000,7 +2000,6 @@ body.is-theme-dark .topbar-mobile-brand{color:#f4f4f6}
   color:#ffffff;
   box-shadow:0 8px 20px rgba(13,13,16,.16);
 }
-.m-checks .check:has(input:checked) i{border-color:var(--orange)}
 .m-form .modal-submit{
   min-height:clamp(48px,6.4vh,58px);
   padding:12px 28px;
