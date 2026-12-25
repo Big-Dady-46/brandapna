@@ -533,6 +533,11 @@
       let stTick = false;
       const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
       const updateStepsFly = () => {
+        if (window.innerWidth <= 900) {
+          steps.forEach((s) => { s.style.transform = ''; s.style.opacity = ''; });
+          stTick = false;
+          return;
+        }
         const vh = window.innerHeight || 1;
         const startY = vh * 1.18; // enters from well below bottom edge
         const endY = vh * 0.34;   // wider travel window = slower, smoother feel
