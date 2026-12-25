@@ -685,6 +685,27 @@
     window.addEventListener('resize', measurePhz);
     window.addEventListener('load', measurePhz);
     setTimeout(measurePhz, 120);
+
+    // Mobile horizontal arrow buttons
+    const phzVp = phzTrack.parentElement;
+    const phzPrev = $('#phzPrev');
+    const phzNext = $('#phzNext');
+    const phzStep = () => Math.round(window.innerWidth * 0.88);
+    if (phzPrev && phzVp) {
+      phzPrev.addEventListener('click', () => phzVp.scrollBy({ left: -phzStep(), behavior: 'smooth' }));
+    }
+    if (phzNext && phzVp) {
+      phzNext.addEventListener('click', () => phzVp.scrollBy({ left: phzStep(), behavior: 'smooth' }));
+    }
+    if (phzVp) {
+      phzVp.addEventListener('scroll', () => {
+        if (window.innerWidth > 768 || !phzCounter) return;
+        const max = Math.max(1, phzVp.scrollWidth - phzVp.clientWidth);
+        const ratio = Math.min(1, Math.max(0, phzVp.scrollLeft / max));
+        const idx = Math.min(phzTotal, Math.max(1, Math.round(ratio * (phzTotal - 1)) + 1));
+        phzCounter.textContent = '0' + idx + ' / 0' + phzTotal;
+      }, { passive: true });
+    }
   }
 
   /* ------------------------------------------------ CTA dispatch card */

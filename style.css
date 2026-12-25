@@ -2695,5 +2695,25 @@ html,body,main.page{
   }
 }
 
+/* Mobile-only testimonial scroll arrows */
+.phz-arrows{display:none;align-items:center;gap:8px}
+.phz-arrow-btn{
+  width:42px;height:42px;border-radius:50%;
+  background:#ffffff;color:#0d0d10;
+  border:0;font-size:18px;display:grid;place-items:center;
+  box-shadow:0 4px 14px rgba(13,13,16,.08);
+  transition:background .5s cubic-bezier(.22,1,.36,1),color .5s cubic-bezier(.22,1,.36,1),transform .5s cubic-bezier(.22,1,.36,1);
+}
+.phz-arrow-btn:active{background:var(--orange);color:#0d0d10;transform:scale(.94)}
+@media (max-width:768px){
+  .phz-arrows{display:inline-flex}
+  /* Keep hero ALGOFORT wordmark stationary on mobile */
+  .hero-wordmark .wm-letter{
+    transform:none !important;
+    opacity:1 !important;
+    transition:none !important;
+  }
+}
+
 /* section head children cascade */
 .section-head>[data-reveal]:nth-child(2){transition-delay:.08s}
