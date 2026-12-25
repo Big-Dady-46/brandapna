@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Algofort &mdash; Elite Brand Identity &amp; Digital Studio</title>
+<meta name="description" content="Algofort is a brand identity and creative digital design studio shaping iconic brands and high-conversion digital experiences.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111113'/%3E%3Crect x='7' y='7' width='18' height='18' rx='4.5' transform='rotate(45 16 16)' fill='%23ff7400'/%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css?v=42">
+<script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+<!-- Custom cursor -->
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"><span class="cursor-label" id="cursorLabel"></span></div>
+
+<!-- Scroll progress -->
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<!-- Floating image preview for services ledger -->
+<div class="ledger-preview" id="ledgerPreview" aria-hidden="true">
+  <img alt="">
+</div>
+
+<!-- =========================================================
+     LEFT ARCHITECTURAL RAIL
+========================================================= -->
+<aside class="rail" aria-label="Studio index">
+  <a href="#hero" class="rail-brand" data-cursor="hover" aria-label="Algofort home">
+    <img class="rail-brand-img" src="algofort-logo-light-v.png" alt="Algofort" width="81" height="504">
+    <span class="rail-brand-mark"><i class="spark"></i></span>
+  </a>
+
+  <nav class="rail-index" id="railIndex">
+    <a href="#hero" class="rail-item is-active" data-target="hero" data-cursor="hover">
+      <span class="rail-num">01</span><span class="rail-label">Home</span>
+    </a>
+    <a href="#about" class="rail-item" data-target="about" data-cursor="hover">
+      <span class="rail-num">02</span><span class="rail-label">About</span>
+    </a>
+    <a href="#services" class="rail-item" data-target="services" data-cursor="hover">
+      <span class="rail-num">03</span><span class="rail-label">Services</span>
+    </a>
+    <a href="#work" class="rail-item" data-target="work" data-cursor="hover">
+      <span class="rail-num">04</span><span class="rail-label">Work</span>
+    </a>
+    <a href="#process" class="rail-item" data-target="process" data-cursor="hover">
+      <span class="rail-num">05</span><span class="rail-label">Process</span>
+    </a>
+    <a href="#testimonials" class="rail-item" data-target="testimonials" data-cursor="hover">
+      <span class="rail-num">06</span><span class="rail-label">Praise</span>
+    </a>
+  </nav>
+
+  <div class="rail-foot">
+    <span class="rail-foot-txt">EST. 2026</span>
+    <span class="rail-foot-dot"></span>
+  </div>
+</aside>
+
+<!-- =========================================================
+     TOP BAR (floating, right aligned)
+========================================================= -->
+<header class="topbar" id="topbar">
+  <div class="topbar-inner">
+    <a href="#hero" class="topbar-mobile-brand" data-cursor="hover">ALGOFORT<span><i class="spark"></i></span></a>
+
+    <nav class="topbar-nav" id="topbarNav">
+      <a href="#hero" class="roll-link" data-cursor="hover"><span class="roll"><i>Home</i><i>Home</i></span></a>
+      <a href="#about" class="roll-link" data-cursor="hover"><span class="roll"><i>About</i><i>About</i></span></a>
+      <a href="#services" class="roll-link" data-cursor="hover"><span class="roll"><i>Services</i><i>Services</i></span></a>
+      <a href="#work" class="roll-link" data-cursor="hover"><span class="roll"><i>Work</i><i>Work</i></span></a>
+      <a href="#process" class="roll-link" data-cursor="hover"><span class="roll"><i>Process</i><i>Process</i></span></a>
+      <a href="#testimonials" class="roll-link" data-cursor="hover"><span class="roll"><i>Praise</i><i>Praise</i></span></a>
+    </nav>
+
+    <div class="topbar-actions">
+      <button type="button" class="btn-solid open-modal" data-cursor="hover">
+        <span class="btn-roll"><i>Start a Project</i><i>Let's Talk</i></span>
+      </button>
+      <button class="burger" id="burger" aria-label="Menu" data-cursor="hover">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile full screen menu -->
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <nav class="mobile-menu-nav">
+    <a href="#hero"><span>01</span>Home</a>
+    <a href="#about"><span>02</span>About</a>
+    <a href="#services"><span>03</span>Services</a>
+    <a href="#work"><span>04</span>Work</a>
+    <a href="#process"><span>05</span>Process</a>
+    <a href="#testimonials"><span>06</span>Praise</a>
+  </nav>
+  <div class="mobile-menu-foot">
+    <a href="mailto:hello@algofort.com">hello@algofort.com</a>
+    <span>New York &bull; London &bull; Dubai</span>
+  </div>
+</div>
+
+<main class="page">
+
+  <!-- =======================================================
+       1. HERO — EDITORIAL ARCHITECTURAL BANNER
+  ======================================================== -->
+  <section class="hero hero-v2" id="hero" data-theme="light">
+    <div class="hero-bg-grid" aria-hidden="true"></div>
+
+    <div class="hero-v2-top">
+      <div class="section-head hero-section-head" data-reveal>
+        <span class="sec-no">01</span>
+        <span class="sec-tag"><i></i>Independent Creative Atelier</span>
+        <span class="sec-line"></span>
+        <span class="sec-meta">Brand Architecture &bull; Digital Craft</span>
+      </div>
+      <h1 class="hero-title hero-v2-title" data-reveal data-reveal-delay="80">
+        We shape radical<br>brands &amp; digital <span class="title-end">realms<span class="dot">.</span></span>
+      </h1>
+    </div>
+
+    <div class="hero-v2-bottom">
+      <div class="hero-v2-info" data-reveal data-reveal-delay="160">
+        <p class="hero-desc hero-v2-desc">
+          Independent creative atelier partnering with audacious founders to build enduring
+          identities, tactile craft, and scalable digital flagships that command unquestioned
+          category authority.
+        </p>
+        <div class="hero-actions hero-v2-actions">
+          <button type="button" class="btn-solid btn-lg open-modal" data-cursor="hover" data-magnetic>
+            <span class="btn-roll"><i>Start a Project</i><i>Let's Talk</i></span>
+          </button>
+          <a href="#work" class="roll-link roll-link-lg" data-cursor="hover">
+            <span class="roll"><i>Explore Selected Work &rarr;</i><i>Explore Selected Work &rarr;</i></span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-banner-card hero-aside" data-reveal data-reveal-delay="220" data-cursor="view">
+        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1400&q=85" alt="Algofort studio floor" loading="eager">
+        <div class="hbc-overlay" aria-hidden="true"></div>
+        <div class="hbc-top">
+          <span class="hbc-chip"><i class="spark"></i> Studio Showcase</span>
+          <span class="hbc-year">2026</span>
+        </div>
+        <div class="hbc-bottom">
+          <div class="hbc-caption">
+            <strong>Built for category leaders</strong>
+            <span>Identity &bull; Packaging &bull; Flagship Web</span>
+          </div>
+          <a href="#work" class="hbc-arrow" aria-label="View selected work" data-cursor="hover">&#8599;</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-wordmark" aria-hidden="true">
+      <span class="wm-letter">A</span><span class="wm-letter">L</span><span class="wm-letter">G</span><span class="wm-letter">O</span><span class="wm-letter solid">F</span><span class="wm-letter solid">O</span><span class="wm-letter solid">R</span><span class="wm-letter solid">T</span>
+    </div>
+
+    <div class="hero-stats-stage" id="heroStatsStage">
+      <div class="hero-stats-sticky">
+        <div class="hero-stats hero-stats-v2" id="heroStats">
+          <div class="stat-card sc-white is-first" data-cursor="hover">
+            <span class="sc-idx">01</span>
+            <div class="sc-body">
+              <span class="stat-val"><span class="count" data-count="140" data-prefix="$" data-suffix="M+">$0M+</span></span>
+              <span class="stat-lbl">Client Market Valuation</span>
+            </div>
+          </div>
+
+          <div class="stat-card sc-orange" data-cursor="hover">
+            <span class="sc-idx">02</span>
+            <div class="sc-body">
+              <span class="stat-val"><span class="count" data-count="98" data-suffix="%">0%</span></span>
+              <span class="stat-lbl">Partner Retention Rate</span>
+            </div>
+          </div>
+
+          <div class="stat-card sc-image" data-cursor="hover">
+            <img class="sc-bg-img" src="https://images.unsplash.com/photo-1550684848-fac1c5b4e853?auto=format&fit=crop&w=900&q=85" alt="" loading="lazy" aria-hidden="true">
+            <span class="sc-bg-scrim" aria-hidden="true"></span>
+            <span class="sc-idx">03</span>
+            <div class="sc-body">
+              <span class="stat-val"><span class="count" data-count="24" data-suffix="+">0+</span></span>
+              <span class="stat-lbl">Global Design Honors</span>
+            </div>
+          </div>
+
+          <a href="#about" class="stat-card stat-card-cta sc-black" data-cursor="hover">
+            <span class="sc-idx">Discover</span>
+            <div class="sc-cta-row">
+              <span class="sc-cta-txt">Scroll to<br>explore</span>
+              <span class="sc-cta-btn" aria-hidden="true">&#8595;</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================================================
+       2. SKEWED DOUBLE MARQUEE
+  ======================================================== -->
+  <section class="strips" aria-hidden="true" data-theme="light">
+    <div class="strip strip-dark">
+      <div class="strip-track">
+        <div class="strip-group">
+          <span>Brand Strategy</span><b class="sep-mark"><i class="spark"></i></b><span>Visual Identity</span><b class="sep-mark"><i class="spark"></i></b><span>Digital Experiences</span><b class="sep-mark"><i class="spark"></i></b><span>Art Direction</span><b class="sep-mark"><i class="spark"></i></b><span>Bespoke Typography</span><b class="sep-mark"><i class="spark"></i></b><span>Creative Development</span><b class="sep-mark"><i class="spark"></i></b>
+        </div>
+        <div class="strip-group">
+          <span>Brand Strategy</span><b class="sep-mark"><i class="spark"></i></b><span>Visual Identity</span><b class="sep-mark"><i class="spark"></i></b><span>Digital Experiences</span><b class="sep-mark"><i class="spark"></i></b><span>Art Direction</span><b class="sep-mark"><i class="spark"></i></b><span>Bespoke Typography</span><b class="sep-mark"><i class="spark"></i></b><span>Creative Development</span><b class="sep-mark"><i class="spark"></i></b>
+        </div>
+      </div>
+    </div>
+    <div class="strip strip-orange">
+      <div class="strip-track strip-track-rev">
+        <div class="strip-group">
+          <span>Strategy</span><b class="sep-mark"><i class="spark"></i></b><span>Identity</span><b class="sep-mark"><i class="spark"></i></b><span>Packaging</span><b class="sep-mark"><i class="spark"></i></b><span>UI / UX</span><b class="sep-mark"><i class="spark"></i></b><span>Editorial</span><b class="sep-mark"><i class="spark"></i></b><span>Systems</span><b class="sep-mark"><i class="spark"></i></b>
+        </div>
+        <div class="strip-group">
+          <span>Strategy</span><b class="sep-mark"><i class="spark"></i></b><span>Identity</span><b class="sep-mark"><i class="spark"></i></b><span>Packaging</span><b class="sep-mark"><i class="spark"></i></b><span>UI / UX</span><b class="sep-mark"><i class="spark"></i></b><span>Editorial</span><b class="sep-mark"><i class="spark"></i></b><span>Systems</span><b class="sep-mark"><i class="spark"></i></b>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================================================
+       3. ABOUT — MANIFESTO SPREAD
+  ======================================================== -->
+  <section class="about" id="about" data-theme="light">
+    <div class="section-head" data-reveal>
+      <span class="sec-no">02</span>
+      <span class="sec-tag"><i></i>Who We Are</span>
+      <span class="sec-line"></span>
+      <span class="sec-meta">Discipline &bull; Precision &bull; Vision</span>
+    </div>
+
+    <div class="about-title-row">
+      <h2 class="display-title" data-reveal>
+        We architect distinct identities that refuse to be ignored<span class="dot">.</span>
+      </h2>
+      <span class="ghost-mark" aria-hidden="true">
+        <svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+          <rect x="34" y="34" width="52" height="52" rx="14"/>
+          <rect x="34" y="34" width="52" height="52" rx="14" transform="rotate(45 60 60)"/>
+          <circle cx="60" cy="60" r="14"/>
+        </svg>
+      </span>
+    </div>
+
+    <div class="about-cols">
+      <div class="about-col about-col-left" data-reveal>
+        <p class="about-p first-p">
+          <span class="dropcap">M</span>ost brands whisper into the void. We build identities with
+          presence, depth, and unmistakable resonance &mdash; blending strategic conviction with
+          relentless craft to position our clients at the undisputed vanguard of their industries.
+        </p>
+
+        <div class="about-foot">
+          <div class="pill-cloud" data-reveal>
+            <span class="pill">Strategy</span>
+            <span class="pill">Brand Identity</span>
+            <span class="pill">Research</span>
+            <span class="pill">Consultation</span>
+            <span class="pill">Communication</span>
+            <span class="pill">Digital Systems</span>
+          </div>
+          <a href="#services" class="roll-link roll-link-lg" data-cursor="hover" data-reveal>
+            <span class="roll"><i>Explore all disciplines &rarr;</i><i>Explore all disciplines &rarr;</i></span>
+          </a>
+        </div>
+      </div>
+      <div class="about-col" data-reveal data-reveal-delay="120">
+        <p class="about-p">
+          Every engagement starts with a hard question: what would make this brand impossible to
+          ignore? From that answer we build the strategy, the type, the colour, the motion and the
+          product surface &mdash; one coherent system, engineered to hold up at billboard scale and
+          at 12&nbsp;pixels.
+        </p>
+        <div class="about-figure">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80" alt="Algofort studio practice" loading="lazy">
+          <span class="figure-cap">Fig. 01 &mdash; Studio practice, 2026</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================================================
+       4. SERVICES — HOVER LEDGER
+  ======================================================== -->
+  <section class="services" id="services" data-theme="light">
+    <div class="section-head" data-reveal>
+      <span class="sec-no">03</span>
+      <span class="sec-tag"><i></i>Our Services</span>
+      <span class="sec-line"></span>
+      <span class="sec-meta">Disciplined Craft</span>
+    </div>
+
+    <div class="services-top">
+      <h2 class="display-title services-title" data-reveal>
+        Capabilities<span class="inline-star"><i class="spark"></i></span>
+      </h2>
+      <p class="services-lead" data-reveal data-reveal-delay="120">
+        Comprehensive creative solutions tailored to elevate your presence, unlock new market
+        valuation, and command lasting authority.
+      </p>
+    </div>
+
+    <div class="ledger" id="ledger">
+      <a class="ledger-row" href="#work" data-img="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=800&q=80" data-cursor="view" data-reveal>
+        <span class="l-idx">01</span>
+        <div class="l-main">
+          <h3 class="l-title">Brand Strategy &amp; Positioning</h3>
+          <p class="l-sum">Market analysis, audience definition, brand narrative, and positioning thesis.</p>
+        </div>
+        <div class="l-tags"><span>Positioning</span><span>Narrative</span></div>
+        <span class="l-arrow">&#8599;</span>
+      </a>
+
+      <a class="ledger-row" href="#work" data-img="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=800&q=80" data-cursor="view" data-reveal data-reveal-delay="60">
+        <span class="l-idx">02</span>
+        <div class="l-main">
+          <h3 class="l-title">Visual Identity &amp; Design Systems</h3>
+          <p class="l-sum">Logomarks, custom typography, harmonious palettes, and design tokens.</p>
+        </div>
+        <div class="l-tags"><span>Identity</span><span>Typography</span></div>
+        <span class="l-arrow">&#8599;</span>
+      </a>
+
+      <a class="ledger-row" href="#work" data-img="https://images.unsplash.com/photo-1607083206968-13611e3d76db?auto=format&fit=crop&w=800&q=80" data-cursor="view" data-reveal data-reveal-delay="120">
+        <span class="l-idx">03</span>
+        <div class="l-main">
+          <h3 class="l-title">Packaging &amp; Tangible Craft</h3>
+          <p class="l-sum">Structural packaging, unboxing rituals, print finishes, and dielines.</p>
+        </div>
+        <div class="l-tags"><span>Packaging</span><span>Finishing</span></div>
+        <span class="l-arrow">&#8599;</span>
+      </a>
+
+      <a class="ledger-row" href="#work" data-img="https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=800&q=80" data-cursor="view" data-reveal data-reveal-delay="180">
+        <span class="l-idx">04</span>
+        <div class="l-main">
+          <h3 class="l-title">Digital Experiences &amp; UI/UX</h3>
+          <p class="l-sum">Bespoke flagship websites, fluid micro-interactions, and performant code.</p>
+        </div>
+        <div class="l-tags"><span>UI/UX</span><span>Creative Web</span></div>
+        <span class="l-arrow">&#8599;</span>
+      </a>
+
+      <a class="ledger-row" href="#work" data-img="https://images.unsplash.com/photo-1516414447565-b14be0adf13e?auto=format&fit=crop&w=800&q=80" data-cursor="view" data-reveal data-reveal-delay="240">
+        <span class="l-idx">05</span>
+        <div class="l-main">
+          <h3 class="l-title">Art Direction &amp; Brand Collateral</h3>
+          <p class="l-sum">Editorial lookbooks, campaign direction, investor decks, and digital assets.</p>
+        </div>
+        <div class="l-tags"><span>Editorial</span><span>Direction</span></div>
+        <span class="l-arrow">&#8599;</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- =======================================================
+       4B. SCROLL-SCRUBBED WHITE → BLACK TRANSITION STAGE
+  ======================================================== -->
+  <section class="shift-sec" id="shift" data-theme="auto" aria-label="Brand manifesto transition">
+    <div class="shift-sticky" id="shiftStage">
+      <div class="shift-orb" id="shiftOrb" aria-hidden="true"></div>
+      <div class="shift-grid-bg" aria-hidden="true"></div>
+
+      <div class="shift-inner">
+        <div class="section-head shift-section-head">
+          <span class="sec-no">03B</span>
+          <span class="sec-tag"><i></i>Brand Manifesto</span>
+          <span class="sec-line"></span>
+          <span class="sec-meta shift-readout">
+            <span class="shift-mode" id="shiftMode">Light</span>
+            <span class="shift-bar"><i id="shiftBarFill"></i></span>
+            <span class="shift-pct" id="shiftPct">00%</span>
+          </span>
+        </div>
+
+        <h2 class="shift-statement" id="shiftStatement">
+          <span>We</span> <span>turn</span> <span class="is-accent">bold</span> <span>vision</span>
+          <span>into</span> <span>unforgettable</span> <span class="is-accent">digital</span>
+          <span>craft</span> <span>built</span> <span>to</span> <span>lead</span> <span>categories</span><span class="dot">.</span>
+        </h2>
+
+        <div class="shift-bottom">
+          <p class="shift-sub">
+            From strategic foundations to high-contrast digital flagships, every pixel shifts
+            with intention as brands evolve from quiet ideas into unmistakable market authority.
+          </p>
+          <div class="shift-emblem" id="shiftEmblem" aria-hidden="true">
+            <svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.6">
+              <rect x="34" y="34" width="52" height="52" rx="14"/>
+              <rect x="34" y="34" width="52" height="52" rx="14" transform="rotate(45 60 60)"/>
+              <circle cx="60" cy="60" r="14"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================================================
+       5. WORK — HORIZONTAL DRAG GALLERY
+  ======================================================== -->
+  <section class="work" id="work" data-dark-reveal data-theme="dark">
+    <div class="section-head section-head-dark" data-reveal>
+      <span class="sec-no">04</span>
+      <span class="sec-tag"><i></i>Selected Archives</span>
+      <span class="sec-line"></span>
+      <span class="sec-meta">Sequential Releases [2024&ndash;2026]</span>
+    </div>
+
+    <div class="work-head">
+      <h2 class="display-title work-title" data-reveal>Selected<br>Cases<span class="dot">.</span></h2>
+      <div class="work-head-aside" data-reveal data-reveal-delay="120">
+        <p>Each commission represents an exhaustive pursuit of category dominance. Drag across the strip to experience our case studies in sequence.</p>
+        <div class="work-ctrl">
+          <button class="ctrl-btn" id="workPrev" aria-label="Previous" data-cursor="hover">&#8592;</button>
+          <button class="ctrl-btn" id="workNext" aria-label="Next" data-cursor="hover">&#8594;</button>
+          <span class="drag-hint">&#8596; Drag</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="work-rail" id="workRail" data-cursor="drag">
+      <article class="case" data-cursor="view">
+        <div class="case-media">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=85" alt="Aura Architecture" loading="lazy">
+        </div>
+        <div class="case-top">
+          <span class="case-badge">01 / 04 &bull; Brand Architecture</span>
+          <span class="case-year">2026</span>
+        </div>
+        <div class="case-bottom">
+          <div>
+            <h3 class="case-title">Monumental Identity</h3>
+            <p class="case-desc">Visual system &amp; spatial monograph for an architectural practice.</p>
+          </div>
+          <span class="case-cta">Explore Case</span>
+        </div>
+      </article>
+
+      <article class="case" data-cursor="view">
+        <div class="case-media">
+          <img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=1600&q=85" alt="Vanguard Fragrance Atelier" loading="lazy">
+        </div>
+        <div class="case-top">
+          <span class="case-badge">02 / 04 &bull; Luxury Packaging</span>
+          <span class="case-year">2025</span>
+        </div>
+        <div class="case-bottom">
+          <div>
+            <h3 class="case-title">Tactile Amber Packaging</h3>
+            <p class="case-desc">Custom apothecary vessels and sensory boutique flagship.</p>
+          </div>
+          <span class="case-cta">Explore Case</span>
+        </div>
+      </article>
+
+      <article class="case" data-cursor="view">
+        <div class="case-media">
+          <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=1600&q=85" alt="Kroma Spatial Systems" loading="lazy">
+        </div>
+        <div class="case-top">
+          <span class="case-badge">03 / 04 &bull; Design System</span>
+          <span class="case-year">2025</span>
+        </div>
+        <div class="case-bottom">
+          <div>
+            <h3 class="case-title">Digital Design Architecture</h3>
+            <p class="case-desc">Modular component tokens and interactive web platform.</p>
+          </div>
+          <span class="case-cta">Explore Case</span>
+        </div>
+      </article>
+
+      <article class="case" data-cursor="view">
+        <div class="case-media">
+          <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=1600&q=85" alt="Solace Objects Lookbook" loading="lazy">
+        </div>
+        <div class="case-top">
+          <span class="case-badge">04 / 04 &bull; Tactile Editorial</span>
+          <span class="case-year">2024</span>
+        </div>
+        <div class="case-bottom">
+          <div>
+            <h3 class="case-title">Editorial Monograph</h3>
+            <p class="case-desc">Clothbound brand publication and curated print lookbook.</p>
+          </div>
+          <span class="case-cta">Explore Case</span>
+        </div>
+      </article>
+    </div>
+
+    <div class="work-progress"><span id="workBar"></span></div>
+  </section>
+
+  <!-- =======================================================
+       5B. SCROLL-SCRUBBED BLACK → WHITE CLOSING STAGE
+  ======================================================== -->
+  <section class="shift-sec shift-sec-out" id="shiftOut" data-theme="auto" aria-label="Transition back to light canvas">
+    <div class="shift-sticky shift-sticky-out" id="shiftOutStage">
+      <div class="shift-orb shift-orb-close" id="shiftOutOrb" aria-hidden="true"></div>
+      <div class="shift-grid-bg" aria-hidden="true"></div>
+
+      <div class="shift-inner">
+        <div class="section-head shift-section-head">
+          <span class="sec-no">04B</span>
+          <span class="sec-tag"><i></i>Creative Process</span>
+          <span class="sec-line"></span>
+          <span class="sec-meta shift-readout">
+            <span class="shift-mode" id="shiftOutMode">Dark</span>
+            <span class="shift-bar"><i id="shiftOutBarFill"></i></span>
+            <span class="shift-pct" id="shiftOutPct">00%</span>
+          </span>
+        </div>
+
+        <h2 class="shift-statement" id="shiftOutStatement">
+          <span>Clear</span> <span>strategy</span> <span class="is-accent">sharp</span> <span>execution</span>
+          <span>engineered</span> <span>for</span> <span class="is-accent">lasting</span>
+          <span>market</span> <span>impact</span><span class="dot">.</span>
+        </h2>
+
+        <div class="shift-bottom">
+          <p class="shift-sub">
+            Every breakthrough moves from bold exploration back to crystal clarity &mdash;
+            four disciplined milestones designed for velocity, craft, and measurable scale.
+          </p>
+          <div class="shift-emblem" id="shiftOutEmblem" aria-hidden="true">
+            <svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.6">
+              <rect x="34" y="34" width="52" height="52" rx="14"/>
+              <rect x="34" y="34" width="52" height="52" rx="14" transform="rotate(45 60 60)"/>
+              <circle cx="60" cy="60" r="14"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================================================
+       6. PROCESS — STICKY SPLIT TIMELINE
+  ======================================================== -->
+  <section class="process" data-curtain id="process" data-theme="light">
+    <div class="section-head" data-reveal>
+      <span class="sec-no">05</span>
+      <span class="sec-tag"><i></i>Methodology</span>
+      <span class="sec-line"></span>
+      <span class="sec-meta">Battle-tested Sprint</span>
+    </div>
+
+    <div class="process-grid">
+      <div class="process-sticky">
+        <h2 class="display-title" data-reveal>A disciplined sprint to iconic impact<span class="dot">.</span></h2>
+        <p class="process-intro" data-reveal data-reveal-delay="120">
+          Four phase-gated milestones built for extreme velocity and pristine finish. Each phase
+          closes with a signed-off deliverable before the next begins.
+        </p>
+        <div class="process-meter" data-reveal data-reveal-delay="180">
+          <span class="meter-label">Sprint progress</span>
+          <div class="meter-track"><i id="processBar"></i></div>
+          <span class="meter-val" id="processVal">01 / 04</span>
+        </div>
+      </div>
+
+      <ol class="process-list">
+        <li class="step" data-step="1">
+          <div class="step-head">
+            <span class="step-num">01</span>
+            <span class="step-badge">Discovery</span>
+          </div>
+          <h3 class="step-title">Market Immersion &amp; Positioning Thesis</h3>
+          <p class="step-body">We deconstruct competitor positioning, interview executive leadership, and synthesize user perception into an undeniable commercial positioning brief.</p>
+          <div class="step-deliverables"><span>&bull; Competitor Analysis</span><span>&bull; Positioning Narrative</span></div>
+        </li>
+
+        <li class="step" data-step="2">
+          <div class="step-head">
+            <span class="step-num">02</span>
+            <span class="step-badge">Worldbuilding</span>
+          </div>
+          <h3 class="step-title">Aesthetic Direction &amp; Identity Craft</h3>
+          <p class="step-body">We sculpt bespoke logomarks, formulate custom typographic hierarchies, and engineer harmonious color palettes that demand immediate market reverence.</p>
+          <div class="step-deliverables"><span>&bull; Custom Logomarks</span><span>&bull; Typography &amp; Palette</span></div>
+        </li>
+
+        <li class="step" data-step="3">
+          <div class="step-head">
+            <span class="step-num">03</span>
+            <span class="step-badge">Execution</span>
+          </div>
+          <h3 class="step-title">Tangible Touchpoints &amp; Digital UI/UX</h3>
+          <p class="step-body">We translate the identity across high-fidelity touchpoints: luxury packaging finishes, letterpress print collateral, and fluid, lightning-fast digital platforms.</p>
+          <div class="step-deliverables"><span>&bull; Packaging &amp; Print</span><span>&bull; 60fps Web Interfaces</span></div>
+        </li>
+
+        <li class="step" data-step="4">
+          <div class="step-head">
+            <span class="step-num">04</span>
+            <span class="step-badge">Scale</span>
+          </div>
+          <h3 class="step-title">Systemization &amp; Global Launch</h3>
+          <p class="step-body">We assemble complete component design tokens, comprehensive brand guidelines, and provide hands-on launch assistance for seamless global scaling.</p>
+          <div class="step-deliverables"><span>&bull; Design Token Kit</span><span>&bull; Production Hand-off</span></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- =======================================================
+       7. PRAISE — STICKY HORIZONTAL SCROLL GALLERY (LIGHT)
+  ======================================================== -->
+  <section class="praise praise-hz" id="testimonials" data-theme="light">
+    <div class="phz-sticky" id="phzSticky">
+      <div class="phz-top">
+        <div class="section-head" data-reveal>
+          <span class="sec-no">06</span>
+          <span class="sec-tag"><i></i>Client Testimonials</span>
+          <span class="sec-line"></span>
+          <span class="sec-meta">Executive Acclaim</span>
+        </div>
+
+        <div class="phz-head">
+          <h2 class="display-title phz-title" data-reveal>What partners say<span class="dot">.</span></h2>
+          <div class="phz-meta-ctrl">
+            <span class="phz-hint">Scroll to glide &rarr;</span>
+            <span class="phz-counter" id="phzCounter">01 / 04</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="phz-viewport">
+        <div class="phz-track" id="phzTrack">
+          <article class="th-card is-lead" data-cursor="hover">
+            <div class="th-top">
+              <span class="th-num">01</span>
+              <span class="q-stars" aria-label="5 out of 5 rating"><i class="spark"></i><i class="spark"></i><i class="spark"></i><i class="spark"></i><i class="spark"></i></span>
+            </div>
+            <blockquote class="th-quote">
+              &ldquo;Algofort completely transformed how investors and luxury clients perceive us. World-class precision and speed.&rdquo;
+            </blockquote>
+            <div class="th-foot">
+              <div class="th-who">
+                <span class="th-av">MV</span>
+                <div>
+                  <strong>Marcus Vance</strong>
+                  <small>CEO &bull; Aura Architecture, NYC</small>
+                </div>
+              </div>
+              <span class="th-tag">Identity</span>
+            </div>
+          </article>
+
+          <article class="th-card" data-cursor="hover">
+            <div class="th-top">
+              <span class="th-num">02</span>
+              <span class="q-stars" aria-label="5 out of 5 rating"><i class="spark"></i><i class="spark"></i><i class="spark"></i><i class="spark"></i><i class="spark"></i></span>
+            </div>
+            <blockquote class="th-quote">
+              &ldquo;They challenged our thinking and crafted an identity that effortlessly doubled our market pricing.&rdquo;
+            </blockquote>
+            <div class="th-foot">
+              <div class="th-who">
+                <span class="th-av">CS</span>
+                <div>
+                  <strong>Camilla Solberg</strong>
+                  <small>Creative Director &bull; Vanguard Atelier</small>
+                </div>
+              </div>
+              <span class="th-tag">Packaging</span>
+            </div>
+          </article>
+
+          <article class="th-card" data-cursor="hover">
+            <div class="th-top">
+              <span class="th-num">03</span>
+              <span class="q-stars" aria-label="5 out of 5 rating"><i class="spark"></i><i class="spark"></i><i class="spark"></i><i class="spark"></i><i class="spark"></i></span>
+            </div>
+            <blockquote class="th-quote">
+              &ldquo;Rare mastery over strategy, physical packaging, and fluid digital interaction. Simply unmatched.&rdquo;
+            </blockquote>
+            <div class="th-foot">
+              <div class="th-who">
+                <span class="th-av">DS</span>
+                <div>
+                  <strong>Derrick Sterling</strong>
+                  <small>Principal &bull; Kroma Systems, Zurich</small>
+                </div>
+              </div>
+              <span class="th-tag">Systems</span>
+            </div>
+          </article>
+
+          <article class="th-card" data-cursor="hover">
+            <div class="th-top">
+              <span class="th-num">04</span>
+              <span class="q-stars" aria-label="5 out of 5 rating"><i class="spark"></i><i class="spark"></i><i class="spark"></i><i class="spark"></i><i class="spark"></i></span>
+            </div>
+            <blockquote class="th-quote">
+              &ldquo;Their design architecture propelled us to a $60M Series B. Depth and aesthetic vision are second to none.&rdquo;
+            </blockquote>
+            <div class="th-foot">
+              <div class="th-who">
+                <span class="th-av">ER</span>
+                <div>
+                  <strong>Elena Rostova</strong>
+                  <small>VP Product &bull; Solaris FinTech</small>
+                </div>
+              </div>
+              <span class="th-tag">FinTech</span>
+            </div>
+          </article>
+
+          <div class="th-card th-cta-card">
+            <span class="th-cta-kicker"><i class="spark"></i> Next Story</span>
+            <h3 class="th-cta-title">Your brand could be next<span class="dot">.</span></h3>
+            <button type="button" class="btn-solid btn-lg open-modal" data-cursor="hover" data-magnetic>
+              <span class="btn-roll"><i>Start a Project</i><i>Let's Talk</i></span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="phz-bar-wrap" aria-hidden="true">
+        <div class="phz-bar-track"><i id="phzBar"></i></div>
+      </div>
+    </div>
+  </section>
+
+    <!-- =======================================================
+       8. CTA — BILLBOARD + BLACK INFO PANEL
+  ======================================================== --><section class="cta" id="contact" data-theme="accent">
+    <div class="cta-pattern" aria-hidden="true"></div>
+
+    <div class="cta-inner">
+      <div class="cta-lead">
+        <span class="cta-kicker" data-reveal><i></i>Let&rsquo;s Talk</span>
+        <h2 class="cta-title" data-reveal data-reveal-delay="70">Have an audacious project in mind<span>?</span></h2>
+        <p class="cta-sub" data-reveal data-reveal-delay="140">
+          We partner with a strictly limited cohort of founders and design directors each quarter.
+          Let&rsquo;s explore how we can position your brand at the absolute summit.
+        </p>
+        <div class="cta-tags" data-reveal data-reveal-delay="200">
+          <span>24h response</span><span>NDA on request</span><span>Fixed-scope sprints</span>
+        </div>
+      </div>
+
+      <aside class="cta-orbital" data-reveal data-reveal-delay="160">
+        <button type="button" class="orb-btn open-modal" data-cursor="hover" data-magnetic aria-label="Start a Project">
+          <svg class="orb-ring" viewBox="0 0 220 220" aria-hidden="true">
+            <defs>
+              <path id="orbCirclePath" d="M 110, 110 m -88, 0 a 88,88 0 1,1 176,0 a 88,88 0 1,1 -176,0"/>
+            </defs>
+            <text>
+              <textPath href="#orbCirclePath" startOffset="0%" textLength="544" lengthAdjust="spacing">
+                START A PROJECT &bull; BOOKING Q1 2026 &bull; ALGOFORT STUDIO &bull;
+              </textPath>
+            </text>
+          </svg>
+          <span class="orb-core">
+            <span class="orb-arrow">&#8599;</span>
+            <span class="orb-txt">Let&rsquo;s Talk</span>
+          </span>
+        </button>
+
+        <button type="button" class="orb-mail" id="copyMailBtn" data-mail="hello@algofort.com" data-cursor="hover">
+          <span>hello@algofort.com</span>
+          <small id="copyMailState">Copy</small>
+        </button>
+        <div class="orb-meta">2 slots left &bull; NYC &bull; LDN &bull; DXB</div>
+      </aside>
+    </div>
+
+    <div class="cta-base" aria-hidden="true">
+      <div class="cb-track">
+        <span>Start a Project <i class="spark"></i> Start a Project <i class="spark"></i> Start a Project <i class="spark"></i></span>
+        <span>Start a Project <i class="spark"></i> Start a Project <i class="spark"></i> Start a Project <i class="spark"></i></span>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =======================================================
+       9. FOOTER — CLEAN MODERN STUDIO
+  ======================================================== -->
+  <footer class="footer footer-clean" data-theme="dark">
+    <div class="fc-hero">
+      <a href="#hero" class="f-logo" aria-label="Algofort home">
+        <img class="f-logo-img" src="algofort-logo-light.png" alt="Algofort" width="504" height="81">
+      </a>
+      <h2 class="fc-title">Let&rsquo;s build something iconic<span class="dot">.</span></h2>
+      <a href="mailto:hello@algofort.com" class="fc-mail" data-cursor="hover">
+        <span>hello@algofort.com</span>
+        <b aria-hidden="true">&#8599;</b>
+      </a>
+    </div>
+
+    <div class="fc-bar">
+      <p class="fc-copy">&copy; <span id="year">2026</span> Algofort</p>
+
+      <nav class="fc-nav" aria-label="Footer navigation">
+        <a href="#about" data-cursor="hover">About</a>
+        <a href="#services" data-cursor="hover">Services</a>
+        <a href="#work" data-cursor="hover">Work</a>
+        <a href="#process" data-cursor="hover">Process</a>
+        <a href="#testimonials" data-cursor="hover">Praise</a>
+      </nav>
+
+      <div class="fc-social">
+        <a href="#" data-cursor="hover">Instagram</a>
+        <a href="#" data-cursor="hover">LinkedIn</a>
+        <a href="#" data-cursor="hover">X</a>
+      </div>
+    </div>
+  </footer>
+
+</main>
+
+<!-- =======================================================
+     MODAL
+========================================================= -->
+<div class="modal-overlay" id="modal" aria-hidden="true">
+  <div class="modal-card" role="dialog" aria-modal="true" aria-label="Start a Project">
+    <button class="modal-close" id="modalClose" aria-label="Close" data-cursor="hover">&times;</button>
+
+    <span class="modal-pre"><i class="spark"></i> Initial Briefing</span>
+    <h3 class="modal-title">Start a Project<span class="dot">.</span></h3>
+    <p class="modal-sub">Tell us about your brand vision, target timeline, and goals.</p>
+
+    <form class="modal-form" id="briefForm">
+      <div class="f-row">
+        <label class="f-field">
+          <span>Your Name</span>
+          <input type="text" required placeholder="Alex Morgan">
+        </label>
+        <label class="f-field">
+          <span>Work Email</span>
+          <input type="email" required placeholder="alex@brand.com">
+        </label>
+      </div>
+
+      <div class="f-field">
+        <span>Disciplines Needed</span>
+        <div class="checks">
+          <label class="check"><input type="checkbox" checked><i></i>Brand Strategy</label>
+          <label class="check"><input type="checkbox" checked><i></i>Visual Identity</label>
+          <label class="check"><input type="checkbox"><i></i>Packaging</label>
+          <label class="check"><input type="checkbox"><i></i>UI/UX &amp; Web</label>
+        </div>
+      </div>
+
+      <label class="f-field">
+        <span>Project Overview</span>
+        <textarea rows="3" placeholder="Briefly describe what you're building..."></textarea>
+      </label>
+
+      <button type="submit" class="btn-solid btn-lg modal-submit">
+        <span class="btn-roll"><i>Submit Brief</i><i>Send Now</i></span>
+      </button>
+
+      <p class="form-ok" id="formOk">&#10003; Thank you! Your brief has been received. Our principals will respond within 24 hours.</p>
+    </form>
+  </div>
+</div>
+
+<!-- Scroll progress floating back-to-top button -->
+<button type="button" class="scroll-fab" id="scrollFab" aria-label="Back to top" data-cursor="hover">
+  <svg viewBox="0 0 56 56" aria-hidden="true">
+    <circle class="sf-track" cx="28" cy="28" r="25" />
+    <circle class="sf-ring" id="sfRing" cx="28" cy="28" r="25" />
+  </svg>
+  <span class="sf-arrow" aria-hidden="true">&#8593;</span>
+</button>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+<script src="script.js?v=42"></script>
+</body>
+</html>
